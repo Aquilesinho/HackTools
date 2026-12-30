@@ -11,7 +11,7 @@ SERVIDORES = [
     "https://hacktools-fdep.onrender.com/",
 ]
 
-INTERVALO = 300
+INTERVALO = 30
 TIMEOUT = 30
 TENTATIVAS = 3
 
